@@ -45,8 +45,8 @@ fun main() {
             is NumberFormatException -> println("This is NumberFormatException  e: $e")
             is IllegalArgumentException -> println("This is IllegalArgumentException  e: $e")
             is IllegalStateException -> println("This is IllegalStateException  e: $e")
-            is OutOfMemoryError -> println("This is OutOfMemoryError  e: $e")
-            is StackOverflowError -> println("This is StackOverflowError  e: $e")
+                //        is OutOfMemoryError -> println("This is OutOfMemoryError  e: $e")
+            //  is StackOverflowError -> println("This is StackOverflowError  e: $e")
             else -> println("This is Exception  e:$e")
         }
     }
